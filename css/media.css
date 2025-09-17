@@ -1,0 +1,39 @@
+@media(max-width:767px){
+    .roadmap img{
+        width: 60% !important;
+    }
+}
+@media(max-width:575px){
+    .navbar-brand img{
+        width: 75%;
+    }
+    .wrapper {
+        margin-top: 80px;
+    }
+    .roadmap img{
+        width: 50% !important;
+    }
+    footer img{
+        width: 100px;
+    }
+    .coptright a {
+        font-size: 8px;
+    }
+    .footer_social_div p {
+        font-size: 8px;
+    }
+    .icon ul li a {
+        font-size: 16px;
+    }
+    .icon {
+        width: 55px;
+    }
+    .footer_social_div {
+        bottom: 10px;
+    }
+}
+@media (max-width:320px){
+    .navbar-brand{
+        width: 60%;
+    }
+}
